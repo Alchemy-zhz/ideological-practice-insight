@@ -8,6 +8,7 @@
 |---|---|
 | 仓库名 | `ideological-practice-insight` |
 | 仓库描述 | 面向“思政践悟”的团队科研协作仓库：提供六人分工、研究流程、practice-research-log Skill、日志模板与治理规范。 |
+| 仓库 URL | https://github.com/Alchemy-zhz/ideological-practice-insight |
 | 可见性 | Private（暂定） |
 | 默认分支 | `main` |
 | 许可证 | MIT（暂定，最终以确认后的 `LICENSE` 文件为准） |
@@ -267,11 +268,11 @@ ideological-practice-insight/
 当前仓库为 Private。获得邀请和访问权限后，使用团队确认的仓库地址克隆：
 
 ```powershell
-git clone <PRIVATE_REPO_URL> ideological-practice-insight
+git clone https://github.com/Alchemy-zhz/ideological-practice-insight.git ideological-practice-insight
 Set-Location .\ideological-practice-insight
 ```
 
-`<PRIVATE_REPO_URL>` 需要在远程仓库创建后由团队填写，不应使用虚构链接。
+该仓库为 Private；只有获得授权的成员可以访问。
 
 ### 7.2 安装或启用 Skill
 
@@ -512,9 +513,9 @@ MIT 的主要特点包括：
 | 本地仓库骨架 | 已创建 |
 | Skill 集成 | 已完成 |
 | Git 初始化 | 已完成 |
-| 远程仓库 | 未创建 |
+| 远程仓库 | 已创建私有仓库 |
 | 本地首次提交 | 已完成 |
-| 远程推送 | 未执行 |
+| 远程推送 | 已完成 |
 | 原始 DOCX/PDF 权利审查 | 待确认 |
 | 成员姓名、权限和截止日期 | 待团队填写 |
 
@@ -539,7 +540,7 @@ MIT 的主要特点包括：
 
 1. 完成本地仓库结构和 Skill 集成。
 2. 初始化 Git 并进行首次本地提交。
-3. 创建私有远程仓库并配置权限。
+3. 配置私有远程仓库权限、分支保护与协作设置。
 4. 完成 G1 基线门：术语表、证据入口和日志索引。
 5. 完成 G2 可行性门：数据、实验、算力、工具和伦理检查。
 6. 完成 G3 第 5 章接口门。
