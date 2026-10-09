@@ -1,0 +1,62 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*
+secrets*
+token*
+password*
+
+# Raw documents and exports
+*.docx
+*.pdf
+~$*
+*.tmp
+*.bak
+
+# Data and large model assets
+data/
+raw-data/
+datasets/
+models/
+checkpoints/
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Notebooks and runtime output
+.ipynb_checkpoints/
+outputs/
+logs/
+*.log
+
+# Office and OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
