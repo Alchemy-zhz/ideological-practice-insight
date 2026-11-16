@@ -19,6 +19,8 @@
 - `records/audit/P6-worklog-index-2026-11-16.md`
 - `records/risks/P6-cross-chapter-risk-index-2026-11-16.md`
 
+- `records/worklogs/P6/2026-11-16-closeout.md`
+
 ## 交付与更新方法
 
 包内manifest.csv记录内容文件的仓库路径、字节数和SHA256；不包含其自身，以免循环校验。包内GitHub交付回执记录本轮提交与PR，snapshot.json记录读取的来源版本。汇报候选稿与核验记录随正文复制入包；不含密钥、原始第三方材料或他人未合并全文。
