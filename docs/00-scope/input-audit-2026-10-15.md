@@ -23,7 +23,7 @@
 | I-05 | 分工方案（简化版） | `六人分工与GitHub协作方案_简化版.docx`（本地，20 段） | 题目口径收窄结论：主基底＝心身智能教育大模型关键技术调研，可控文本生成作为第 5 章的输出控制机制案例，不作整篇主标题；P1—P6 职责一句话口径 | 团队方案 | 已读取核验；与 I-04 口径一致 |
 | I-06 | 日志 Skill | `practice-research-log\SKILL.md` 及 `references\agent-prompts.md`、`references\templates.md`（本地）；仓库 `skills/practice-research-log/` | 日志写入路径 `records/worklogs/<P编号>/<YYYY-MM-DD>.md`；不得编造工时、产出、实验、决策、链接；P6 只审计索引、不代写 | 团队自建 | 已读取核验（本地与仓库文件一致） |
 | I-07 | 仓库治理文件 | 仓库根目录：README.md、CONTRIBUTING.md、CODEOWNERS、CHANGELOG.md、LICENSE、.gitignore、.env.example、`.github/ISSUE_TEMPLATE/*`（chapter/experiment/record/review）、`PULL_REQUEST_TEMPLATE.md` | README 含角色接口、G0—G5、记录规范、隐私红线、第 14 节待团队确认事项；CODEOWNERS 全局规则：所有指向 main 的 PR 需所有者复核 | P6 | 已核验 |
-| I-08 | 仓库现状 | GitHub `Alchemy-zhz/ideological-practice-insight` | Private；默认分支 main；5 个提交，最新 `dc473f3 docs: require owner review in PR template`；Issue 0、PR 0、分支仅 main；`docs/**`、`code/**`、`records/**` 均为 `.gitkeep` 占位；`references/claims.csv` 84 B、`references/library.bib` 114 B（疑似占位，待核验） | P6 | 已核验 |
+| I-08 | 仓库现状 | 本仓库 Private 副本（账号信息不入库） | Private；默认分支 main；5 个提交，最新 `dc473f3 docs: require owner review in PR template`；Issue 0、PR 0、分支仅 main；`docs/**`、`code/**`、`records/**` 均为 `.gitkeep` 占位；`references/claims.csv` 84 B、`references/library.bib` 114 B（疑似占位，待核验） | P6 | 已核验 |
 | I-09 | 成员映射 | 操作者 2026-10-15 提供 | 见下表 | 操作者 | 已登记；GitHub 账号访问状态已核验 |
 | I-10 | 材料授权 | 操作者 2026-10-15：「材料允许入库」 | 原始 DOCX/PDF 允许进入仓库 | 操作者 | 已确认；与 README 现行规则冲突，见 G-05 |
 | I-11 | 本地克隆 | 受控项目材料，未纳入仓库 | main 分支、工作区干净，可建分支与 PR | P1 | 已完成 |
