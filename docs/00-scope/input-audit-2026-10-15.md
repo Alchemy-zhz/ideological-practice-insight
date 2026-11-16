@@ -5,7 +5,7 @@
 - 任务ID：P1-0（启动与输入审计）
 - 日期：2026-10-15
 - 时区：Asia/Shanghai
-- 执行人：P1 （）
+- 执行人：P1
 - 状态：草稿，待操作者确认后入库
 - 审计性质：只读。本次未写入仓库、未创建分支或提交。
 - 上游依据：操作者 2026-10-14/15 的口头确认、本地源材料 5 份、GitHub 私有仓库 `ideological-practice-insight`（只读查询）
@@ -22,8 +22,8 @@
 | I-04 | 分工方案（重构版） | `六人分工与GitHub协作方案_重构版.docx`（本地，100 段 + 45 表） | 工作包分工＋统一接口资产＋质量门 G0—G5；章节责任矩阵；复核链（P1—P6／P2—P3／P4—P5）；计划工作量 17/17/17/17/16/16 U＝100 U（每人 16%—18%）；里程碑 v0.1-outline / v0.5-draft / v0.9-integrated / v1.0-submission；GitHub 操作规则；6 类记录模板；10 条待团队确认事项 | 团队方案 | 已读取核验；方案自标「待团队确认」 |
 | I-05 | 分工方案（简化版） | `六人分工与GitHub协作方案_简化版.docx`（本地，20 段） | 题目口径收窄结论：主基底＝心身智能教育大模型关键技术调研，可控文本生成作为第 5 章的输出控制机制案例，不作整篇主标题；P1—P6 职责一句话口径 | 团队方案 | 已读取核验；与 I-04 口径一致 |
 | I-06 | 日志 Skill | `practice-research-log\SKILL.md` 及 `references\agent-prompts.md`、`references\templates.md`（本地）；仓库 `skills/practice-research-log/` | 日志写入路径 `records/worklogs/<P编号>/<YYYY-MM-DD>.md`；不得编造工时、产出、实验、决策、链接；P6 只审计索引、不代写 | 团队自建 | 已读取核验（本地与仓库文件一致） |
-| I-07 | 仓库治理文件 | 仓库根目录：README.md、CONTRIBUTING.md、CODEOWNERS、CHANGELOG.md、LICENSE、.gitignore、.env.example、`.github/ISSUE_TEMPLATE/*`（chapter/experiment/record/review）、`PULL_REQUEST_TEMPLATE.md` | README 含角色接口、G0—G5、记录规范、隐私红线、第 14 节待团队确认事项；CODEOWNERS 全局规则：所有指向 main 的 PR 需  复核 | P6 | 已核验 |
-| I-08 | 仓库现状 | GitHub `Alchemy-zhz/ideological-practice-insight` | Private；默认分支 main；5 个提交，最新 `dc473f3 docs: require owner review in PR template`；Issue 0、PR 0、分支仅 main；`docs/**`、`code/**`、`records/**` 均为 `.gitkeep` 占位；`references/claims.csv` 84 B、`references/library.bib` 114 B（疑似占位，待核验） | P6 | 已核验 |
+| I-07 | 仓库治理文件 | 仓库根目录：README.md、CONTRIBUTING.md、CODEOWNERS、CHANGELOG.md、LICENSE、.gitignore、.env.example、`.github/ISSUE_TEMPLATE/*`（chapter/experiment/record/review）、`PULL_REQUEST_TEMPLATE.md` | README 含角色接口、G0—G5、记录规范、隐私红线、第 14 节待团队确认事项；CODEOWNERS 全局规则：所有指向 main 的 PR 需所有者复核 | P6 | 已核验 |
+| I-08 | 仓库现状 | 本仓库 Private 副本（账号信息不入库） | Private；默认分支 main；5 个提交，最新 `dc473f3 docs: require owner review in PR template`；Issue 0、PR 0、分支仅 main；`docs/**`、`code/**`、`records/**` 均为 `.gitkeep` 占位；`references/claims.csv` 84 B、`references/library.bib` 114 B（疑似占位，待核验） | P6 | 已核验 |
 | I-09 | 成员映射 | 操作者 2026-10-15 提供 | 见下表 | 操作者 | 已登记；GitHub 账号访问状态已核验 |
 | I-10 | 材料授权 | 操作者 2026-10-15：「材料允许入库」 | 原始 DOCX/PDF 允许进入仓库 | 操作者 | 已确认；与 README 现行规则冲突，见 G-05 |
 | I-11 | 本地克隆 | 受控项目材料，未纳入仓库 | main 分支、工作区干净，可建分支与 PR | P1 | 已完成 |
@@ -49,7 +49,7 @@
 | G-01 | 老师无书面题目、字数、格式、截止时间与答辩要求 | 已确认「目前没有要求」 | P1-1 范围冻结、里程碑设定、全部章节篇幅定档 | 操作者 / 老师 | 启动会（G0）前 |
 | G-02 | 正式副标题未定 | 缺失 | P1-1、第 1 章 | P1＋老师 | G0 前 |
 | G-03 | 成员可用时间、技能分布、备份关系 | 缺失 | P1-2 RACI、工作量审计的最终人岗匹配 | 操作者（全员） | G0 前 |
-| G-04 | P5  无仓库权限、未收到邀请 | 已核验（404） | P5 的全部协作、第 5 章双线接口、PR 复核链 | 操作者（Owner 操作） | 第一周内 |
+| G-04 | P5 无仓库权限、未收到邀请 | 已核验（404） | P5 的全部协作、第 5 章双线接口、PR 复核链 | 操作者（Owner 操作） | 第一周内 |
 | G-05 | 材料入库授权与 README「原始 DOCX、PDF 默认不放入仓库」规则冲突 | 已确认冲突 | P1-1 范围说明、仓库结构决策 | P1（决策记录） | P1-1 内 |
 | G-06 | 分支保护 / Rulesets 不可用（私库无 GitHub Pro，API 403） | 已核验 | 不可违反规则第 5 条「禁止直推 main」与第 6 条强制复核缺乏技术保障 | P1（三选一决策） | P1-3 前 |
 | G-07 | `references/claims.csv`、`library.bib` 疑似空占位 | 待核验 | P3 的 G1 基线门交付 | P3 | G1 前 |
@@ -72,7 +72,7 @@
 | C-04 | 分支保护方案：升级 GitHub Pro / 仓库转 Public / 接受仅流程约束 | 操作者（Owner） | 规则第 5、6 条能否被技术强制 | P1-3 前 |
 | C-05 | 材料入库方式：原件直接提交，还是仅在 `references/` 记录来源与校验值 | 操作者 | 版权、仓库体积、第三方素材边界 | P1-1 内 |
 | C-06 | 原型（知识库 / Prompt / RAG / 可控生成案例）是否纳入范围 | 操作者＋老师 | P4/P5 工作包与 G2 门 | G0 前 |
-| C-07 | 是否邀请 P5  | 操作者 | P5 无法开工 | 第一周内 |
+| C-07 | 是否邀请 P5 | 操作者 | P5 无法开工 | 第一周内 |
 | C-08 | 项目正式中文名称口径 | 操作者 | 所有对外标题与 Release 命名 | P1-1 前 |
 
 ---
