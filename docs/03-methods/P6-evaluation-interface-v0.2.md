@@ -57,6 +57,6 @@ P4前半所提三项问题的回应：表达偏好、词法覆盖与语义安全
 
 ## 同日新增返修复审：设计接口通过
 
-对PR #9@`edc1bbf94848534393bb8b546df05442adc7cda0`实际复审后，P6确认MET-01—08及delivery_state/rating_state/handover_state、control_axis_id与dim_id分离可用于当前设计文稿，见[正式Review](https://github.com/Alchemy-zhz/ideological-practice-insight/pull/9#pullrequestreview-5919674313)。上文“尚未拆分、不能签认”是先前快照，不再代表该版本字段状态。D3七点评分与控制满足率分别报告；评价执行参数及P4新字段确认、P1冻结仍开放。
+对PR #9@`edc1bbf94848534393bb8b546df05442adc7cda0`实际复审后，P6确认MET-01—08及delivery_state/rating_state/handover_state、control_axis_id与dim_id分离可用于当前设计文稿，见正式Review（PR #9，Review ID 5919674313）。上文“尚未拆分、不能签认”是先前快照，不再代表该版本字段状态。D3七点评分与控制满足率分别报告；评价执行参数及P4新字段确认、P1冻结仍开放。
 
 P2当前接口已在第6、7章采用：Q2a知识与机理、Q2b推理、Q3a适配、Q3b持续学习；效率来自SQ2.D6，以E贯穿Q1—Q4并在Q5汇总。原有Q1—Q5主编号不变；这不是把P5的D1—D6与SQ2.D1—D6合并。

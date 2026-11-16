@@ -1,6 +1,6 @@
 # P6 跨章风险关联索引
 
-日期2026-11-16；P6本章风险仍为11项，全部开放。本表只整理关联，不把其他风险合并消失，也不新增已发生事件。来源：P6-risk-register-v0.2.md及[所查P5风险清单](https://github.com/Alchemy-zhz/ideological-practice-insight/blob/5553a88dab5ab68580d3436cf01ebf52a440df6a/records/risks/p5-ethics-data-risk.md)。具体触发、措施、停止与责任角色沿用来源；人员未落实仍待指定。
+日期2026-11-16；P6本章风险仍为11项，全部开放。本表只整理关联，不把其他风险合并消失，也不新增已发生事件。来源：P6-risk-register-v0.2.md及所查P5风险清单（`records/risks/p5-ethics-data-risk.md`（提交/分支 `5553a88dab5ab68580d3436cf01ebf52a440df6a`））。具体触发、措施、停止与责任角色沿用来源；人员未落实仍待指定。
 
 | P5来源编号 | P6关联 | 整合处理 |
 |---|---|---|

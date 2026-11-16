@@ -1,6 +1,6 @@
 # P6 对11月16日合并门禁评论的回应
 
-依据：[P1评论6907960211](https://github.com/Alchemy-zhz/ideological-practice-insight/pull/4#issuecomment-6907960211)及其后的[正式通过记录5916919744](https://github.com/Alchemy-zhz/ideological-practice-insight/pull/4#pullrequestreview-5916919744)。本记录由AI辅助核查，不修改已本人确认的个人日志，不将新增工作追记为此前已确认。
+依据：P1评论6907960211（PR #4，Comment ID 6907960211）及其后的正式通过记录5916919744（PR #4，Review ID 5916919744）。本记录由AI辅助核查，不修改已本人确认的个人日志，不将新增工作追记为此前已确认。
 
 ## 实际进展
 
@@ -8,7 +8,7 @@
 |---|---|---|
 | P1旧审查需新复审 | 已读取P1对c6c389a的APPROVED；章节正文自该提交未变 | 关闭P1作者侧返修，不等于全部门禁通过 |
 | 请求P1及P5复审 | 本记录提交后通过GitHub Reviewers正式请求；实际发送结果以PR Reviewers及交付回执为准 | P5年龄、知情同意、撤回、风险、人工接管仍待复审 |
-| 在PR #10提交正式Review | 已对当前头提交`206098ae8c0849940eba835d494fdd91259c5141`提交[正式复审](https://github.com/Alchemy-zhz/ideological-practice-insight/pull/10#pullrequestreview-5917050871) | P1-R1—R3在P6专项范围通过；不代替P3引用终核或所有者批准 |
+| 在PR #10提交正式Review | 已对当前头提交`206098ae8c0849940eba835d494fdd91259c5141`提交正式复审（PR #10，Review ID 5917050871） | P1-R1—R3在P6专项范围通过；不代替P3引用终核或所有者批准 |
 | 明确术语与第5章签认 | 逐角色状态见下表及评价接口文件新增节 | 未代P2/P4/P5签署 |
 | 先请求复审再转Ready | 上传后按此顺序执行；实际状态以PR页面为准 | Ready表示可供审查，不代表可合并 |
 
