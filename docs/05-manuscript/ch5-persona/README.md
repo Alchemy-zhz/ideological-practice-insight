@@ -42,6 +42,8 @@
 | P5-14 | 第二周互审表（P4↔P5） | `docs/05-manuscript/ch5-persona/review-round2-P4P5.md` | 第二周交叉检验 | 模板已建，待 P4 初稿 |
 | P5-15 | 个人工作日志 | `records/worklogs/P5/2026-11-03.md` | 过程记录 | 待本人确认 |
 | P5-16 | 设定卡示例（PS-001） | `docs/03-methods/persona/personas/PS-001.md` | 数据卡（DC-002） | 示例卡，验证规范可执行；正式设定卡待产出 |
+| P5-17 | 评分表样张（R-04） | `docs/03-methods/persona/rating-sheet.md` | 问卷和量表 | 结构已定；条目措辞与刻度待预测试 |
+| P5-18 | 第二周工作日志 | `records/worklogs/P5/2026-11-16.md` | 过程记录 | 已确认（2026-11-16） |
 
 ## 3. 与 P4 的分工边界
 
