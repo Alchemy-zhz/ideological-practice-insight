@@ -6,17 +6,19 @@
 
 第1/5/6/8章共同定义、维度关系、第8章逐节替换以及已合并来源去重，统一见 [追加整合表](integration-followup-2026-11-16.md)。本表与追加表共用Q1—Q5及E，不重复建立编号。
 
+补充状态：P1 Review 5920766567已限定通过定义与问题组织；P6 Review 5920679685已限定回签第6/7章，并给出应用提交e8036666066961fddb24a9549fcd1e811b1f0003。P3来源终核、P4/P5采纳及全篇冻结仍待完成；本表不升级为团队已冻结。
+
 ## 1. 输入版本与使用方式
 
 已实际读取：
 
 | 成员 | 输入与位置 | 本轮用途 |
 |---|---|---|
-| P1 | [第1章V0.2](https://github.com/Alchemy-zhz/ideological-practice-insight/blob/p1-week2-drafts/docs/05-manuscript/ch1-introduction/draft-v0.2.md)，1.3/1.5 | 定义及SQ2六项的基准 |
-| P3 | [第4章V0.1](https://github.com/Alchemy-zhz/ideological-practice-insight/blob/ch3-4-technology-p3-week1/docs/05-manuscript/ch4-technology/draft-v0.1.md) | 技术术语和方法边界 |
+| P1 | 第1章V0.2（版本 `p1-week2-drafts`，文件 `docs/05-manuscript/ch1-introduction/draft-v0.2.md`），1.3/1.5 | 定义及SQ2六项的基准 |
+| P3 | 第4章V0.1（版本 `ch3-4-technology-p3-week1`，文件 `docs/05-manuscript/ch4-technology/draft-v0.1.md`） | 技术术语和方法边界 |
 | P4 | main第5章 `ch5-controlcap/draft-v0.1.md` | 可控描述案例；方法细节由P4专项复核 |
-| P5 | [个性部分V0.2](https://github.com/Vladimirchen07127/ideological-practice-insight/blob/ch5-persona-P5/docs/05-manuscript/ch5-persona/draft-v0.2.md)，5.6—5.13 | 个性控制、表达档位与教育适配 |
-| P6 | [第6—7章V0.2](https://github.com/Alchemy-zhz/ideological-practice-insight/blob/ch6-7-synthesis-P6-week1/docs/05-manuscript/ch6-7-synthesis/draft-v0.2.md) | 评价、接管、效率与未来方向 |
+| P5 | 个性部分V0.2（版本 `ch5-persona-P5`，文件 `docs/05-manuscript/ch5-persona/draft-v0.2.md`），5.6—5.13 | 个性控制、表达档位与教育适配 |
+| P6 | 第6—7章V0.2（版本 `ch6-7-synthesis-P6-week1`，文件 `docs/05-manuscript/ch6-7-synthesis/draft-v0.2.md`） | 评价、接管、效率与未来方向 |
 
 链接指向本次读取时的分支，后续可能移动。各作者应用替换前应核对版本；本包没有直接覆盖他人的分支。第2/3章的新正文使用 `draft-v0.2.md`，原中文标题V0.1保留为历史稿，不与新正文拼接。
 

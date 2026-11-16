@@ -6,10 +6,10 @@
 
 ## 1. 本次实际读取的依据
 
-- [Issue #15](https://github.com/Alchemy-zhz/ideological-practice-insight/issues/15)及[PR #11](https://github.com/Alchemy-zhz/ideological-practice-insight/pull/11)当前评论：P1两条返修意见仍开放，未见对8429bbb的新复核结论。
-- [PR #4跨章审计](https://github.com/Alchemy-zhz/ideological-practice-insight/blob/77e6cdf9618482b7976c254df6188129be26c670/records/audit/P6-cross-chapter-audit-2026-11-16.md)：首轮P2快照是3a55458，main快照是1d677a5；附有同日后续状态，不将首轮状态当作实时全仓结论。
-- [PR #12](https://github.com/Alchemy-zhz/ideological-practice-insight/pull/12)：已合并至main的f8815c4a49bef3735857a834fa42b5ce3c73ef44；本轮依据该固定提交的[claims.csv](https://github.com/Alchemy-zhz/ideological-practice-insight/blob/f8815c4a49bef3735857a834fa42b5ce3c73ef44/references/claims.csv)和[library.bib](https://github.com/Alchemy-zhz/ideological-practice-insight/blob/f8815c4a49bef3735857a834fa42b5ce3c73ef44/references/library.bib)，35条主张、19项来源。已读取此前下载的该版文件，并打开固定提交网页核对。
-- [P1第8章V0.2](https://github.com/Alchemy-zhz/ideological-practice-insight/blob/p1-week2-drafts/docs/05-manuscript/ch8-conclusion/draft-v0.2.md)：实际读取8.1—8.6。分支后续可能变化，应用时须再次核对。
+- Issue #15及PR #11当前评论：P1两条返修意见仍开放，未见对8429bbb的新复核结论。
+- PR #4跨章审计（版本 `77e6cdf9618482b7976c254df6188129be26c670`，文件 `records/audit/P6-cross-chapter-audit-2026-11-16.md`）：首轮P2快照是3a55458，main快照是1d677a5；附有同日后续状态，不将首轮状态当作实时全仓结论。
+- PR #12：已合并至main的f8815c4a49bef3735857a834fa42b5ce3c73ef44；本轮依据该固定提交的claims.csv（版本 `f8815c4a49bef3735857a834fa42b5ce3c73ef44`，文件 `references/claims.csv`）和library.bib（版本 `f8815c4a49bef3735857a834fa42b5ce3c73ef44`，文件 `references/library.bib`），35条主张、19项来源。已读取此前下载的该版文件，并打开固定提交网页核对。
+- P1第8章V0.2（版本 `p1-week2-drafts`，文件 `docs/05-manuscript/ch8-conclusion/draft-v0.2.md`）：实际读取8.1—8.6。分支后续可能变化，应用时须再次核对。
 - PR #4已出现P5对77e6cdf的伦理专项通过（Review 5917867352），覆盖范围有限；不将其视为P2术语签认、P3引用终核或最终合并批准。
 
 ## 2. 第1、5、6、8章共同采用的定义
