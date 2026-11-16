@@ -12,4 +12,4 @@
 | P6 | [2026-11-09-week2.md](https://github.com/Alchemy-zhz/ideological-practice-insight/blob/6430bf708a1dc36e043616ba5ece0a74a34aea40/records/worklogs/P6/2026-11-09-week2.md) | 已本人确认；属于提前自修记录 |
 | P6 | [2026-11-16.md](https://github.com/Alchemy-zhz/ideological-practice-insight/blob/6430bf708a1dc36e043616ba5ece0a74a34aea40/records/worklogs/P6/2026-11-16.md) | 已本人确认；本轮收尾不追记到该确认中 |
 
-P2在PR #11、P3在PR #5的个人目录仅见占位，未见独立个人日志；这不代表未工作。待本人提供日志或说明其位置。本轮只索引已有且可定位文件；P6收尾补充日志已于本轮获本人明确确认，见[2026-11-16-closeout.md](../worklogs/P6/2026-11-16-closeout.md)，U与工时仍待补充。
+P2在PR #4评论6913070859明确说明：本地已有日志草稿，但本人要求暂不入库；按其意愿保留，不催写或推断未工作。P3所查PR #5个人目录仅见占位，未见独立个人日志；不代表未工作，待本人提供位置。本轮只索引已有且可定位文件；P6收尾补充日志已于本轮获本人明确确认，见[2026-11-16-closeout.md](../worklogs/P6/2026-11-16-closeout.md)，U与工时仍待补充。
