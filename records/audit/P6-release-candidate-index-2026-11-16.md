@@ -1,0 +1,26 @@
+# P6 发布候选索引与提交包清单
+
+日期2026-11-16；状态：候选，未经最终批准，未创建Release。单一正文入口为draft-v0.2.md，沿用P1已审章节内容；待P5复审、术语/引用/接口确认后才可标为终稿。当前不导入其他成员分支正文，不覆盖共享台账。
+
+## 文件入口
+
+- `docs/05-manuscript/ch6-7-synthesis/draft-v0.2.md`
+- `docs/05-manuscript/ch6-7-synthesis/evidence-and-review-v0.1.md`
+- `docs/03-methods/P6-evaluation-interface-v0.2.md`
+- `docs/02-literature/p6-claims-v0.1.csv`
+- `records/risks/P6-risk-register-v0.2.md`
+- `records/audit/P6-review-P1-2026-11-16.md`
+- `records/audit/P6-gate-response-2026-11-16.md`
+- `records/worklogs/P6/2026-11-09.md`
+- `records/worklogs/P6/2026-11-09-week2.md`
+- `records/worklogs/P6/2026-11-16.md`
+- `docs/05-manuscript/ch6-7-synthesis/final-report-candidate-2026-11-16.md`
+- `records/audit/P6-closeout-audit-2026-11-16.md`
+- `records/audit/P6-worklog-index-2026-11-16.md`
+- `records/risks/P6-cross-chapter-risk-index-2026-11-16.md`
+
+## 交付与更新方法
+
+包内manifest.csv记录内容文件的仓库路径、字节数和SHA256；不包含其自身，以免循环校验。包内GitHub交付回执记录本轮提交与PR，snapshot.json记录读取的来源版本。汇报候选稿与核验记录随正文复制入包；不含密钥、原始第三方材料或他人未合并全文。
+
+现有v0.1及旧工作汇报保留在仓库供历史追溯，本包以最新入口为主。新反馈到达后仅修改对应文件并重新生成校验清单。发布前由P1确认目标提交及批准记录，P6检查整合稿章节/图表/引用/风险编号与包内清单一致。包已生成不等于Release已批准。
