@@ -34,3 +34,7 @@
 - `records/audit/P6-current-review-status-2026-11-16.md`
 
 当前P1结论为待修改；本轮作者侧已修订。候选包不能沿用旧批准标为终稿。Issue #3保留引用终核和最终验收，不随本PR自动关闭。
+
+## 11月17日候选包更新入口
+
+本文件前段为历史交付清单；当前报告改用final-report-candidate-2026-11-17.md。新增P6-review-status.md、P6-current-review-status-2026-11-17.md、P6-worklog-index-2026-11-17.md及docs/02-literature/p6-p3-reference-review-request-2026-11-17.md。完整本轮内容以包内manifest.csv为准。P3正式引用复核与P1最终批准仍待取得，非Release。
