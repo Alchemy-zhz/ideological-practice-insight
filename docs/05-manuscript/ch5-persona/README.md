@@ -39,7 +39,7 @@
 | P5-11 | 合成人物设定卡规范 | `docs/03-methods/persona/persona-spec.md` | 数据卡（DC-002） | 已完成（规范）；设定卡待产出 |
 | P5-12 | **第 5 章后半部分初稿（第一周交付）** | `docs/05-manuscript/ch5-persona/draft-v0.1.md` | 第 5 章后半部分 | draft-v0.1 已完成，五部分结构；外部断言待核验 |
 | P5-13 | 早期设计稿（已被 P5-12 取代） | 未入库（原 `draft.md`，仅存于本地归档） | — | 不提交；如需追溯见 `_archive` 副本 |
-| P5-14 | 第二周互审表（P4↔P5） | `docs/05-manuscript/ch5-persona/review-round2-P4P5.md` | 第二周交叉检验 | 模板已建，待 P4 初稿 |
+| P5-14 | 第二周互审表（P4↔P5） | `docs/05-manuscript/ch5-persona/review-round2-P4P5.md` | 第二周交叉检验 | P4/P5 已互审；接口由 P4 回签、P1 冻结 |
 | P5-15 | 个人工作日志 | `records/worklogs/P5/2026-11-03.md` | 过程记录 | 已确认（2026-11-16） |
 | P5-16 | 设定卡示例（PS-001） | `docs/03-methods/persona/personas/PS-001.md` | 数据卡（DC-002） | 示例卡，验证规范可执行；正式设定卡待产出 |
 | P5-17 | 评分表样张（R-04） | `docs/03-methods/persona/rating-sheet.md` | 问卷和量表 | 结构已定；条目措辞与刻度待预测试 |
