@@ -8,8 +8,8 @@
 
 - 指定审查：PR #11 `5a406a9860a84bd3a018c4ac15e33b49a2f3b155`。
 - 发布Review覆盖：`0e0fec2f2943f23e1e2a146f2f9dbb6cb4a2972c`。来源表和正文与指定提交忽略行尾格式后无内容差异。
-- [正式Review 5922770811](https://github.com/Alchemy-zhz/ideological-practice-insight/pull/11#pullrequestreview-5922770811)已提交，平台返回APPROVED及上述commit_id；本证据PR的非作者验收另行请求。
-- [来源表固定版本](https://github.com/Alchemy-zhz/ideological-practice-insight/blob/0e0fec2f2943f23e1e2a146f2f9dbb6cb4a2972c/docs/05-manuscript/ch2-3-theory/source-evidence-v0.2.md)下称“来源表”，[正文固定版本](https://github.com/Alchemy-zhz/ideological-practice-insight/blob/0e0fec2f2943f23e1e2a146f2f9dbb6cb4a2972c/docs/05-manuscript/ch2-3-theory/draft-v0.2.md)下称“P2正文”。PR #11尚未合并，台账明确保留PR归属。
+- PR #11 的正式 Review 5922770811 已提交，绑定上述 `0e0fec2`；本证据PR的非作者验收另行请求。
+- PR #11 @ `0e0fec2` 中的 `docs/05-manuscript/ch2-3-theory/source-evidence-v0.2.md` 下称“来源表”，`docs/05-manuscript/ch2-3-theory/draft-v0.2.md` 下称“P2正文”。PR #11尚未合并，台账明确保留PR归属。
 - 未直接修改P2正文。需要P2纠正的来源ID：无；S5可采用本次补足的第436页定位。来源中仍待全文核验的部分维持限制，不以本轮摘要核验升级。
 
 ## S1—S13逐项记录
