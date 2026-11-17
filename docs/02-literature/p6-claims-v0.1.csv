@@ -1,0 +1,15 @@
+claim_id,claim,source,locator,evidence_type,verification_status,used_in,owner,notes
+P6-C01,HELM采用共同场景下的多指标评价,https://arxiv.org/abs/2211.09110v2,Abstract,论文,摘要级已核对,第6章6.1,P6,R1；待P3整合不代表教育效果已验证
+P6-C02,所研究高中数学情境中练习表现与无工具表现可以分离,https://hamsabastani.github.io/education_llm.pdf,PDF第1至2页摘要及意义说明,论文作者全文,核心段落已核对；更正全文待核验,第6章6.1,P6,R2；不采用效果数字或向心身教育直接外推
+P6-C03,UNESCO教育指导关注人本方法及隐私和适龄验证,https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research,Towards a human-centered approach,机构出版介绍,介绍页已核对,第6章6.2.1,P6,R3；非法律与审批依据
+P6-C04,ControlCap在区域图像描述任务中引入控制词,https://arxiv.org/abs/2401.17910v3,Abstract,论文,摘要级已核对,第6章6.2.2及6.4,P6,R4；教育迁移属于未验证设计
+P6-C05,RAG将参数与非参数记忆结合用于生成,https://arxiv.org/abs/2005.11401v4,Abstract,论文,摘要级已核对,第6章6.2.3,P6,R5；历史方法溯源不计作近五年突破
+P6-C06,TruthfulQA评价模型是否重复错误观念,https://aclanthology.org/2022.acl-long.229/,Abstract,正式出版页,出版页已核对,第6章6.2.4,P6,R6；不引用旧模型数值推断当前性能
+P6-C07,持续微调研究在测试模型任务范围内观察到遗忘,https://arxiv.org/abs/2308.08747v5,Abstract,论文,摘要级已核对,第6章6.2.5及第7章7.4.2,P6,R7；不推广到所有模型或更新方式
+P6-C08,GPTQ研究训练后权重量化及精度效率折中,https://arxiv.org/abs/2210.17323v2,Abstract,论文,摘要级已核对,第6章6.2.6,P6,R8；未引用原文速度或显存数字
+P6-C09,NIST资料列举虚构隐私偏差人机配置及组件集成风险,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf,印刷第4至6页；PDF第7至9页,机构报告,指定风险分类段落已核对,第6章6.2.7及风险清单,P6,R9；项目触发和停止条件为设计
+P6-C10,Human Simulacra研究人物模拟框架与评价,https://arxiv.org/abs/2402.18180v6,Abstract,论文,摘要级已核对,第6章6.2.7及6.4,P6,R10；非真实学生行为或疗效证据
+P6-C11,LLM-as-a-Judge存在位置冗长等评价偏差,https://arxiv.org/abs/2306.05685v4,Abstract,论文,摘要级已核对,第6章6.3.1,P6,R11；不采用一致率数字
+P6-D01,八维评价及案例约束是本章拟议研究框架,docs/05-manuscript/ch6-7-synthesis/draft-v0.1.md,表6-1及表6-2,设计方案,未验证,第6章,P6,需确定任务阈值评审和数据条件
+P6-D02,五至十年时间窗是研究视野而非实现预测,docs/05-manuscript/ch6-7-synthesis/draft-v0.1.md,第7章及表7-1,综合分析与设计,未验证,第7章,P6,待P1与P2核对问题域和范围
+P6-D03,九项风险为前瞻性场景假设而非事故记录,records/risks/P6-week1-risk-register-v0.1.md,风险表,风险假设,待复核,第6至7章,P6,具体责任人待指定；措施效果未验证
