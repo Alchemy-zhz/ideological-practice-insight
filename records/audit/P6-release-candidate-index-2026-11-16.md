@@ -38,3 +38,7 @@
 ## 11月17日候选包更新入口
 
 本文件前段为历史交付清单；当前报告改用final-report-candidate-2026-11-17.md。新增P6-review-status.md、P6-current-review-status-2026-11-17.md、P6-worklog-index-2026-11-17.md及docs/02-literature/p6-p3-reference-review-request-2026-11-17.md。完整本轮内容以包内manifest.csv为准。P3 Review 5933389767已通过本章引用复核；P1最终批准待完成。
+
+## 11月17日最终验收更新
+
+P1 Review 5934227657已通过P6最终复审，PR #4已合并为0c1a186，Issue #3已验收关闭。P5 PR #9已合并为25303f6，第5章设计接口经P1 Review 5934872367最终冻结。以上更新此前待复审、待合并及待冻结状态。R2更正全文转Issue #8非阻断跟进，实际风险及评价执行条件继续维护。当前进度见records/audit/P6-review-status.md。
