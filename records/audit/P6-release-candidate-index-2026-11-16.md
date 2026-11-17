@@ -37,4 +37,4 @@
 
 ## 11月17日候选包更新入口
 
-本文件前段为历史交付清单；当前报告改用final-report-candidate-2026-11-17.md。新增P6-review-status.md、P6-current-review-status-2026-11-17.md、P6-worklog-index-2026-11-17.md及docs/02-literature/p6-p3-reference-review-request-2026-11-17.md。完整本轮内容以包内manifest.csv为准。P3正式引用复核与P1最终批准仍待取得，非Release。
+本文件前段为历史交付清单；当前报告改用final-report-candidate-2026-11-17.md。新增P6-review-status.md、P6-current-review-status-2026-11-17.md、P6-worklog-index-2026-11-17.md及docs/02-literature/p6-p3-reference-review-request-2026-11-17.md。完整本轮内容以包内manifest.csv为准。P3 Review 5933389767已通过本章引用复核；P1最终批准待完成。
