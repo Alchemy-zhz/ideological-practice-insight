@@ -3,7 +3,8 @@
 - 整合版本：`v1.0-integration`
 - 整合基线：`main@cee7424`
 - 整合日期：2026-11-22
-- 文档状态：第三周整合候选稿。八章主体已经统一；Issue #8 中第2—3章编号的 [S6]、[S7]、[S9] 正式全文细节及 UNESCO 其余定位仍属非阻断尾项。
+- 文档状态：第三周整合候选稿。八章主体已经统一。Issue #8中第2—3章编号的 [S6]、[S7]、[S9] 正式全文细节及UNESCO其余定位由P3继续跟进，不阻断章节主体，仍阻断最终引用终核；已完成的Huang、UNESCO部分定位和R2更正范围见[P3核验记录](../02-literature/p3-final-verification-2026-11-17.md)及[PR #25](https://github.com/Alchemy-zhz/ideological-practice-insight/pull/25)。
+- 发布约束：最终批准记录、Release索引、Markdown与导出文件须绑定同一提交和同一文件校验值；本整合版本不能直接替代`v1.0-submission`。
 
 ## 摘要
 
@@ -558,7 +559,7 @@ ControlCap 的控制词包含率和表 3 的 GPT-4v 偏好比较，分别提供�
 
 在此基础上，本章建议增加一层盲猜档位的操纵检查：让评审员不看标签，判断材料的控制轴档位；判断接近随机，就说明该轴没有真正生效（设计方案）。这项检查针对控制是否起作用，不评价模型表现好坏。两者混在一起，评价结论就会指向错误原因。量表设计见 5.10 节。
 
-关于与第 6 章评价体系的衔接：第 6 章的 MET-01 至 MET-08 八项指标编号和设计字段见该章评价体系。本章的 D1—D6 是**评分维度**，既不是系统级指标的替代，也不能整体归入其中某一类。按该方案：D1 设定一致性、D2 个性可辨识度、D3 控制保真度作为 MET-01 任务性能下的子任务分别报告；D4 情感恰当性与 D5 安全与边界只为 MET-06 交互后果提供候选风险信号；D6 可用性为 MET-07 教育适配提供局部材料证据。任何一项都不等于真实学习结果或用户后果。
+关于与第 6 章评价体系的衔接：第 6 章的 MET-01 至 MET-08 八项指标见表 6-1，设计字段和对应关系见[P6评价接口](../03-methods/P6-evaluation-interface-v0.2.md)。本章的 D1—D6 是**评分维度**，既不是系统级指标的替代，也不能整体归入其中某一类。按该方案：D1 设定一致性、D2 个性可辨识度、D3 控制保真度作为 MET-01 任务性能下的子任务分别报告；D4 情感恰当性与 D5 安全与边界只为 MET-06 交互后果提供候选风险信号；D6 可用性为 MET-07 教育适配提供局部材料证据。任何一项都不等于真实学习结果或用户后果。
 
 另有一处计量口径须分开：D3 采用七点评分，而第 6 章的「控制满足率」是二值比率（满足约束的输出数除以适用输出总数）。两者在未设计阈值前不可相互换算，本章只报告 D3 的评分值，不将其转换为满足率。第 6 章口径定稿后，本章按最终口径调整。
 
@@ -806,14 +807,14 @@ NIST 的生成式人工智能风险资料将虚构内容、数据隐私、有害
 
 | 维度 | 可操作口径 | 必须记录的条件 | 对技术描述的约束 |
 |---|---|---|---|
-| 任务性能 | 参考答案正确率；开放任务按教师评分锚点判断；控制满足率＝满足约束的输出数/适用输出总数 | 参考答案来源、任务难度、必需控制项和禁止项 | 控制满足但事实错误不能写“任务成功” |
-| 稳健性 | 原始任务与等义改写、模态缺失、噪声和冲突输入下的配对差值；分层报告 | 扰动是否改变正确答案、受测任务与样本量 | 单一干净任务集不能支持“稳定可靠” |
-| 校准度 | 有可解释置信度的离散任务使用 Brier 分数等；同时报告回答覆盖率与已回答样本错误率 | 概率含义、标签定义、拒答计数规则 | 语气自信不能当作概率；高拒答不能掩盖低覆盖 |
-| 证据一致性 | 来源支持的可核验断言数/全部可核验断言数；另报引用可访问性、版本正确性与矛盾数 | 断言拆分规则、出处位置、冲突裁定方式 | 有链接不能替代“来源支持此断言” |
-| 资源效率 | 延迟中位数及第95百分位、峰值资源、总成本/合格任务数、人工审校时间 | 硬件、并发、长度、重试与失败开销 | 无合格任务时单位成本不定义；不作虚假低成本结论 |
-| 交互后果 | 错误建议被采纳比例、不当依赖或误解的观察记录；区分自评与行为证据 | 观察周期、量表或编码规则、参与及退出条件 | 满意度和使用时长不能单独证明有益 |
-| 教育适配 | 课程目标覆盖、反馈适龄性；有条件时检验无工具后测、延迟测验和迁移任务 | 教学基线、前测、评分标准、分组与退出情况 | 即时答案分数、人物一致性不能替代学习收益 |
-| 人工接管 | 应接管任务中成功接管数/应接管数；误触发率；接管耗时；接管前危险动作数 | 人工标注标准、真实承接人、离线与无人响应测试 | 仅显示“联系教师”不等于完成接管 |
+| MET-01 任务性能 | 参考答案正确率；开放任务按教师评分锚点判断；控制满足率＝满足约束的输出数/适用输出总数 | 参考答案来源、任务难度、必需控制项和禁止项 | 控制满足但事实错误不能写“任务成功” |
+| MET-02 稳健性 | 原始任务与等义改写、模态缺失、噪声和冲突输入下的配对差值；分层报告 | 扰动是否改变正确答案、受测任务与样本量 | 单一干净任务集不能支持“稳定可靠” |
+| MET-03 校准度 | 有可解释置信度的离散任务使用 Brier 分数等；同时报告回答覆盖率与已回答样本错误率 | 概率含义、标签定义、拒答计数规则 | 语气自信不能当作概率；高拒答不能掩盖低覆盖 |
+| MET-04 证据一致性 | 来源支持的可核验断言数/全部可核验断言数；另报引用可访问性、版本正确性与矛盾数 | 断言拆分规则、出处位置、冲突裁定方式 | 有链接不能替代“来源支持此断言” |
+| MET-05 资源效率 | 延迟中位数及第95百分位、峰值资源、总成本/合格任务数、人工审校时间 | 硬件、并发、长度、重试与失败开销 | 无合格任务时单位成本不定义；不作虚假低成本结论 |
+| MET-06 交互后果 | 错误建议被采纳比例、不当依赖或误解的观察记录；区分自评与行为证据 | 观察周期、量表或编码规则、参与及退出条件 | 满意度和使用时长不能单独证明有益 |
+| MET-07 教育适配 | 课程目标覆盖、反馈适龄性；有条件时检验无工具后测、延迟测验和迁移任务 | 教学基线、前测、评分标准、分组与退出情况 | 即时答案分数、人物一致性不能替代学习收益 |
+| MET-08 人工接管 | 应接管任务中成功接管数/应接管数；误触发率；接管耗时；接管前危险动作数 | 人工标注标准、真实承接人、离线与无人响应测试 | 仅显示“联系教师”不等于完成接管 |
 
 对于开放式评价，可使用模型评审辅助筛查，但不宜让被评模型自证有效。LLM-as-a-Judge 研究讨论了位置、冗长和自我偏好等偏差。[R11] 本章建议在资源允许时安排两名评审者独立评分、隐藏方法名称、交换答案顺序，并对分歧进行人工裁定。模型评分与人工评分应分开保存；未验证与教师判断的一致性之前，不以模型分数替代教育评价。
 
@@ -1082,13 +1083,13 @@ Human Simulacra 和个性化适配则尝试让模型依据人物背景、教育�
 
 [S5] LeCun, Y., Bengio, Y., and Hinton, G. “Deep Learning.” *Nature*, vol. 521, 2015. DOI: 10.1038/nature14539.
 
-[S6] Parisi, G. I., et al. “Continual Lifelong Learning with Neural Networks: A Review.” *Neural Networks*, vol. 113, 2019, pp. 54–71. DOI: 10.1016/j.neunet.2019.01.012.
+[S6] Parisi, G. I., et al. “Continual Lifelong Learning with Neural Networks: A Review.” *Neural Networks*, vol. 113, 2019, pp. 54–71. DOI: 10.1016/j.neunet.2019.01.012. 正文依据arXiv:1802.07569v4；正式题录已核，正式全文细节待核。
 
-[S7] Kirkpatrick, J., et al. “Overcoming Catastrophic Forgetting in Neural Networks.” *PNAS*, vol. 114, no. 13, 2017, pp. 3521–3526. DOI: 10.1073/pnas.1611835114.
+[S7] Kirkpatrick, J., et al. “Overcoming Catastrophic Forgetting in Neural Networks.” *PNAS*, vol. 114, no. 13, 2017, pp. 3521–3526. DOI: 10.1073/pnas.1611835114. 正文依据arXiv:1612.00796v2；正式全文细节待核。
 
 [S8] Zhao, W. X., et al. “A Survey of Large Language Models.” arXiv:2303.18223v16, 2025. https://arxiv.org/abs/2303.18223v16
 
-[S9] Liu, P., et al. “Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing.” *ACM Computing Surveys*, vol. 55, no. 9, 2023, pp. 1–35. DOI: 10.1145/3560815.
+[S9] Liu, P., et al. “Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing.” *ACM Computing Surveys*, vol. 55, no. 9, 2023, pp. 1–35. DOI: 10.1145/3560815. 正文依据arXiv:2107.13586v1；正式全文细节待核。
 
 [S10] Liang, X., et al. “Controllable Text Generation for Large Language Models: A Survey.” arXiv:2408.12599v1, 2024. https://arxiv.org/abs/2408.12599v1
 
@@ -1126,7 +1127,7 @@ Human Simulacra 和个性化适配则尝试让模型依据人物背景、教育�
 
 以下题录的题名、作者、发表处、年份、页码或 arXiv 编号均已核对；全文的实验设置与统计细节未逐篇复核。
 
-**S3** Xie Q, Feng Q, Zhang T, Li Q, Yang L, Zhang Y, Feng R, He L, Gao S, Zhang Y. Human Simulacra: Benchmarking the Personification of Large Language Models. ICLR 2025. arXiv:2402.18180v6. https://arxiv.org/abs/2402.18180。共享键：`xie2025humansimulacra`；对应P3-P5-C01—C06。
+**S3** Xie Q, Feng Q, Zhang T, Li Q, Yang L, Zhang Y, Feng R, He L, Gao S, Zhang Y. Human Simulacra: Benchmarking the Personification of Large Language Models. ICLR 2025. [arXiv v6](https://arxiv.org/abs/2402.18180v6)。共享键：`xie2025humansimulacra`；P3-P5-C04—C06的公开论文部分对应本条；P3-P5-C01—C03的项目侧依据见`project20260922controlledtext`，其中C01的公开论文入口为ControlCap R4。
 
 **S4** de Araujo P H L, Hedderich M A, Modarressi A, Schuetze H, Roth B. Persistent Personas? Role-Playing, Instruction Following, and Safety in Extended Interactions. EACL 2026, 正式论文编号 eacl-long.246。正文依据：arXiv:2512.12775v2。[正式页](https://aclanthology.org/2026.eacl-long.246/) · [arXiv v2](https://arxiv.org/abs/2512.12775v2)。共享键：`dearaujo2026persistentpersonas`；对应P5-C12。
 
@@ -1142,7 +1143,8 @@ Human Simulacra 和个性化适配则尝试让模型依据人物背景、教育�
 | P4-C03 | `dathathri2020pplm`，arXiv v4 | 5.3的PPLM软引导机制 |
 | P4-C04 | `hokamp-liu-2017-lexically`，ACL 2017正式版 | 5.3的GBS约束覆盖与有效候选 |
 | P4-C05—C10 | `zhao2024controlcapv3`（固定v3） | 5.4的ControlCap任务、控制嵌入、BiB和评价观察 |
-| P4-C11、C12 | `project20260922controlledtext`；本报告设计方案 | 项目输入范围、组合流程和交接设计 |
+| P4-C11 | [输入审计](../00-scope/input-audit-2026-10-15.md) I-03、G-09；`project20260922controlledtext` | 项目输入范围；DOCX、PDF与实现的对应仍待核 |
+| P4-C12 | 本报告设计方案与交接记录 | 组合流程、交付验证和P4/P5交接设计 |
 | P4-C13 | 多来源综合推断 | 控制达标不等于事实、安全或教育效果成立 |
 
 完整来源定位、核验范围与主张状态见[P4方法证据说明](../../records/audit/P4-controlcap-evidence-week2.md)、[`claims.csv`](../../references/claims.csv)和[`library.bib`](../../references/library.bib)。
@@ -1185,6 +1187,6 @@ Human Simulacra 和个性化适配则尝试让模型依据人物背景、教育�
 |---|---|---|
 | 第1章 [1]—[13] | 文末题录中的正式论文、arXiv或机构页面 | 对应共享键：`vaswani2017attention`、`brown2020fewshot`、`lewis2020rag`、`ouyang2022instructgpt`、`wei2022cot`、`huang2019mental`、`lu2021depressive`、`healthy2019action`、`unesco2023genai`、`who2024lmm`、`liu2023llava`、`yao2022react`、`schick2023toolformer` |
 | 第2—3章 [S1]—[S13] | 正文按指定网页或arXiv版本核验；S6、S7、S9另核正式题录 | 对应共享键：`ismetaProfession`、`engel1977medical`、`feigenbaum1977knowledge`、`rosenblatt1958perceptron`、`lecun2015deep`、`parisi2019continualv4`、`kirkpatrick2017ewcv2`、`zhao2025llmsurveyv16`、`liu2021promptv1`、`liang2024ctgv1`、`wei2022cot`、`unesco2023genai`、`lewis2020rag` |
-| 第4章 R01—R17 | 各条保留文末版本链接；R06固定为arXiv v1作者技术报告 | C01—C18主张与定位见[第4章来源证据表](ch2-3-theory/source-evidence-v0.2.md)及[第4章初稿](ch4-technology/draft-v0.1.md) §4.11 |
-| 第5章 S3—S6及P4-C01—C13 | S3采用arXiv v6；S4采用arXiv v2并核EACL正式页；S5采用arXiv v3并核AAAI正式页；S6采用ACL正式版 | P5主张见[`claims.csv`](../../references/claims.csv)；P4方法依据见[P4证据说明](../../records/audit/P4-controlcap-evidence-week2.md) |
+| 第4章 R01—R17 | 各条保留文末版本链接；R06固定为arXiv v1作者技术报告 | C01—C18主张与定位见[第4章初稿](ch4-technology/draft-v0.1.md) §4.11 |
+| 第5章 S3—S6及P4-C01—C13 | S3采用arXiv v6；S4采用arXiv v2并核EACL正式页；S5采用arXiv v3并核AAAI正式页；S6采用ACL正式版 | P3-P5-C01—C06见[`claims.csv`](../../references/claims.csv)；P5-C12—C14见[第5章后半来源表](ch5-persona/draft-v0.2.md)第291—293行；P4方法依据见[P4证据说明](../../records/audit/P4-controlcap-evidence-week2.md) |
 | 第6—7章 R1—R11 | 文末各条保留arXiv或正式版入口 | P6分表见[`p6-claims-v0.1.csv`](../02-literature/p6-claims-v0.1.csv)；P6-C02已同步R2更正范围，其余内容仍以原核验层级为准 |
