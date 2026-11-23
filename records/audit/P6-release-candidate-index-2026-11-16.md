@@ -42,3 +42,16 @@
 ## 11月17日最终验收更新
 
 P1 Review 5934227657已通过P6最终复审，PR #4已合并为0c1a186，Issue #3已验收关闭。P5 PR #9已合并为25303f6，第5章设计接口经P1 Review 5934872367最终冻结。以上更新此前待复审、待合并及待冻结状态。R2更正全文转Issue #8非阻断跟进，实际风险及评价执行条件继续维护。当前进度见records/audit/P6-review-status.md。
+
+## 2026-11-23 第三周候选索引
+
+| 项目 | 核查记录 |
+|---|---|
+| 整合稿 | PR #26@0a20494 的 `docs/05-manuscript/full-report-v1.0-integration.md` |
+| 候选文件 SHA256 | `1ea5477184e986232d2c8196ab7eecf7140fee699b174d7eddbbe3aeea9ddea7` |
+| 评价接口 | [P6 评价接口](../../docs/03-methods/P6-evaluation-interface-v0.2.md) |
+| 风险登记 | [P6 风险清单](../risks/P6-risk-register-v0.2.md)，11项开放 |
+| 引用状态 | PR #25已核实R2更正范围，Issue #8仍跟踪其他全文与定位 |
+| 复核状态 | P6 Review 6023958426通过该版本专项复核，见[进度入口](P6-review-status.md) |
+
+正式提交待其余专项复审、引用终核及最终批准。届时登记批准提交与各交付文件的路径及各自 SHA256，本表的校验值仅对应本次审阅候选。
