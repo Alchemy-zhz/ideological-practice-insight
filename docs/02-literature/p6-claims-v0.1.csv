@@ -1,6 +1,6 @@
 claim_id,claim,source,locator,evidence_type,verification_status,used_in,owner,notes
 P6-C01,HELM采用共同场景下的多指标评价,https://arxiv.org/abs/2211.09110v2,Abstract,论文,摘要级已核对,第6章6.1,P6,R1；待P3整合不代表教育效果已验证
-P6-C02,所研究高中数学情境中练习表现与无工具表现可以分离,https://hamsabastani.github.io/education_llm.pdf,PDF第1至2页摘要及意义说明,论文作者全文,核心段落已核对；更正全文待核验,第6章6.1,P6,R2；不采用效果数字或向心身教育直接外推
+P6-C02,所研究高中数学情境中练习表现与无工具表现可以分离,https://hamsabastani.github.io/education_llm.pdf,PDF第1至2页摘要及意义说明,论文作者全文,核心段落已核对；更正范围已核（仅更正Osbert Bastani的单位署名）,第6章6.1,P6,R2；不采用效果数字或向心身教育直接外推；2026-11-23同步P3终核记录和PR #25
 P6-C03,UNESCO教育指导关注人本方法及隐私和适龄验证,https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research,Towards a human-centered approach,机构出版介绍,介绍页已核对,第6章6.2.1,P6,R3；非法律与审批依据
 P6-C04,ControlCap在区域图像描述任务中引入控制词,https://arxiv.org/abs/2401.17910v3,Abstract,论文,摘要级已核对,第6章6.2.2及6.4,P6,R4；教育迁移属于未验证设计
 P6-C05,RAG将参数与非参数记忆结合用于生成,https://arxiv.org/abs/2005.11401v4,Abstract,论文,摘要级已核对,第6章6.2.3,P6,R5；历史方法溯源不计作近五年突破
